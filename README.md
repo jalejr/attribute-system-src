@@ -1,2 +1,4 @@
-# godot-attributes-src
-source files for the godot attributes 
+# attribute-system-src
+
+source files for the godot attributes
+
